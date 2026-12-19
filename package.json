@@ -1,0 +1,19 @@
+{
+  "name": "urmusclemate-web",
+  "private": true,
+  "version": "5.9.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ../mobile/scripts/build-legal-site.mjs && cp ../mobile/site/privacy.html ../mobile/site/terms.html ../mobile/site/eula.html ../mobile/site/support.html ../mobile/site/age-suitability.html ../mobile/site/delete-account.html ../mobile/site/logo.png public/ && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}
